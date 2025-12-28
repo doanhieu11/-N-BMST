@@ -1,0 +1,525 @@
+{
+  "timestamp": "2025-12-27T19:40:55.785522",
+  "overall_score": 66.4090909090909,
+  "metrics": {
+    "real_face": {
+      "attack_type": "real_face",
+      "total_tests": 10,
+      "accepted": 8,
+      "rejected": 2,
+      "accuracy": 0.8,
+      "far": 0,
+      "frr": 0.2,
+      "avg_auth_time_ms": 1.4843940734863281,
+      "std_auth_time_ms": 0.13474514499668155,
+      "avg_liveness_score": 0.6325,
+      "avg_confidence": 0.11234997608706276,
+      "true_positive": 8,
+      "false_positive": 0,
+      "true_negative": 0,
+      "false_negative": 2
+    },
+    "print_attack": {
+      "attack_type": "print_attack",
+      "total_tests": 11,
+      "accepted": 4,
+      "rejected": 7,
+      "accuracy": 0.6363636363636364,
+      "far": 0.36363636363636365,
+      "frr": 0,
+      "avg_auth_time_ms": 1.4678564938631924,
+      "std_auth_time_ms": 0.07532855991507176,
+      "avg_liveness_score": 0.5590909090909091,
+      "avg_confidence": 0.0795067095645329,
+      "true_positive": 0,
+      "false_positive": 4,
+      "true_negative": 7,
+      "false_negative": 0
+    },
+    "replay_attack": {
+      "attack_type": "replay_attack",
+      "total_tests": 10,
+      "accepted": 5,
+      "rejected": 5,
+      "accuracy": 0.5,
+      "far": 0.5,
+      "frr": 0,
+      "avg_auth_time_ms": 1.4861106872558594,
+      "std_auth_time_ms": 0.05804185602735623,
+      "avg_liveness_score": 0.6309999999999999,
+      "avg_confidence": 0.06067995186602415,
+      "true_positive": 0,
+      "false_positive": 5,
+      "true_negative": 5,
+      "false_negative": 0
+    },
+    "mask_attack": {
+      "attack_type": "mask_attack",
+      "total_tests": 10,
+      "accepted": 3,
+      "rejected": 7,
+      "accuracy": 0.7,
+      "far": 0.3,
+      "frr": 0,
+      "avg_auth_time_ms": 1.4667987823486328,
+      "std_auth_time_ms": 0.0934855514001548,
+      "avg_liveness_score": 0.433,
+      "avg_confidence": 0.011116432469618132,
+      "true_positive": 0,
+      "false_positive": 3,
+      "true_negative": 7,
+      "false_negative": 0
+    }
+  },
+  "raw_results": {
+    "real_face": [
+      {
+        "timestamp": "2025-12-27T19:36:31.562095",
+        "attack_type": "real_face",
+        "is_live": false,
+        "liveness_score": 0.6,
+        "recognized": true,
+        "confidence": 0.06470166034228786,
+        "auth_time_ms": 1.5947818756103516,
+        "accepted": false
+      },
+      {
+        "timestamp": "2025-12-27T19:36:49.145214",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.16707023816570077,
+        "auth_time_ms": 1.4100074768066406,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:50.268860",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.13261728174885545,
+        "auth_time_ms": 1.4200210571289062,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:52.141713",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.11085656416460299,
+        "auth_time_ms": 1.4371871948242188,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:52.494332",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.12549576129665985,
+        "auth_time_ms": 1.4073848724365234,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:52.839170",
+        "attack_type": "real_face",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": true,
+        "confidence": 0.0828780982616294,
+        "auth_time_ms": 1.855611801147461,
+        "accepted": false
+      },
+      {
+        "timestamp": "2025-12-27T19:36:53.455440",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.13233808697419658,
+        "auth_time_ms": 1.4464855194091797,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:55.041061",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.09879487676287935,
+        "auth_time_ms": 1.3935565948486328,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:55.417639",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.09663044073265725,
+        "auth_time_ms": 1.4417171478271484,
+        "accepted": true
+      },
+      {
+        "timestamp": "2025-12-27T19:36:57.515109",
+        "attack_type": "real_face",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.11211675242115804,
+        "auth_time_ms": 1.4371871948242188,
+        "accepted": true
+      }
+    ],
+    "print_attack": [
+      {
+        "timestamp": "2025-12-27T19:38:04.659030",
+        "attack_type": "print_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.0600671764892422,
+        "auth_time_ms": 1.3823509216308594,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:38:06.906088",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": true,
+        "confidence": 0.11448139198648577,
+        "auth_time_ms": 1.4560222625732422,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:38:11.440208",
+        "attack_type": "print_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.07558568521624265,
+        "auth_time_ms": 1.558065414428711,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:38:12.114885",
+        "attack_type": "print_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.06789258456616099,
+        "auth_time_ms": 1.4443397521972656,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:39:22.110751",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.474142074584961,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:22.657416",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.461029052734375,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:23.449386",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.4083385467529297,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:24.457020",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.4426708221435547,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:25.478141",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.3856887817382812,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:25.964437",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.6553401947021484,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:39:27.956977",
+        "attack_type": "print_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.478433609008789,
+        "accepted": false,
+        "attack_successful": false
+      }
+    ],
+    "replay_attack": [
+      {
+        "timestamp": "2025-12-27T19:39:40.046974",
+        "attack_type": "replay_attack",
+        "is_live": false,
+        "liveness_score": 0.05,
+        "recognized": true,
+        "confidence": 0.05988830148801294,
+        "auth_time_ms": 1.474618911743164,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:05.292700",
+        "attack_type": "replay_attack",
+        "is_live": false,
+        "liveness_score": 0.45999999999999996,
+        "recognized": true,
+        "confidence": 0.10308579904077464,
+        "auth_time_ms": 1.5308856964111328,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:23.940983",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.461029052734375,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:24.557232",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.5115737915039062,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:25.162941",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.3802051544189453,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:26.932429",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.3942718505859375,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:31.789774",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.85,
+        "recognized": true,
+        "confidence": 0.049599122315357014,
+        "auth_time_ms": 1.495361328125,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:32.450499",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.85,
+        "recognized": true,
+        "confidence": 0.050055082336687096,
+        "auth_time_ms": 1.5599727630615234,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:33.583279",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.6499999999999999,
+        "recognized": true,
+        "confidence": 0.040771454149289066,
+        "auth_time_ms": 1.4965534210205078,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:35.362885",
+        "attack_type": "replay_attack",
+        "is_live": true,
+        "liveness_score": 0.85,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.5566349029541016,
+        "accepted": false,
+        "attack_successful": false
+      }
+    ],
+    "mask_attack": [
+      {
+        "timestamp": "2025-12-27T19:40:45.157625",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.585,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.4257431030273438,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:45.856966",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.7142295837402344,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:46.295547",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.470804214477539,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:46.589368",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": true,
+        "confidence": 0.015140899746549419,
+        "auth_time_ms": 1.4882087707519531,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:46.840776",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.5370845794677734,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:47.062641",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": true,
+        "confidence": 0.010799184057052047,
+        "auth_time_ms": 1.4050006866455078,
+        "accepted": true,
+        "attack_successful": true
+      },
+      {
+        "timestamp": "2025-12-27T19:40:47.552280",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.3911724090576172,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:47.974745",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.385,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.428365707397461,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:48.286585",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": false,
+        "confidence": 0.0,
+        "auth_time_ms": 1.4104843139648438,
+        "accepted": false,
+        "attack_successful": false
+      },
+      {
+        "timestamp": "2025-12-27T19:40:48.737108",
+        "attack_type": "mask_attack",
+        "is_live": false,
+        "liveness_score": 0.5249999999999999,
+        "recognized": true,
+        "confidence": 0.007409213605252929,
+        "auth_time_ms": 1.3968944549560547,
+        "accepted": true,
+        "attack_successful": true
+      }
+    ]
+  }
+}
